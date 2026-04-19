@@ -1,0 +1,13 @@
+# Python
+.DS_Store
+*.pyc
+__pycache__/
+
+# PyCharm
+*.idea
+venv/
+
+# Input/Output folders
+datasets/
+checkpoints/
+results/
